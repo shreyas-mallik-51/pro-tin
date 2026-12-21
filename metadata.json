@@ -1,0 +1,6 @@
+{
+  "name": "PD-L1 / PD-1 interface explorer (PDB 4ZQK)",
+  "description": "Interactive 3D structural explorer for the human PD-L1 / PD-1 binding interface from PDB 4ZQK using 3Dmol.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
